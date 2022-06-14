@@ -5,7 +5,7 @@
 1. Tester sees this for the 1st time with no prior knowledge
 
 # Test approach (1st draft)
-1.	Test objectives:  Assessment the web page for any possible bugs 
+1. Test objectives:  Assessment the web page for any possible bugs 
 2.	Test approach: 
 2.1.	Dynamic Approach: Exploratory testing.  
 Reason: there is no requirement documentation and this is the 1st iterative cycle.
