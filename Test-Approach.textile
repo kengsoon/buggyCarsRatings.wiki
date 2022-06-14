@@ -1,8 +1,8 @@
 # Assumption:
-1. 1st day of work and was given this task
-1. There is no requirements documentation
-1. The development follows an iterative methodology.  This is the 1st iterative cycle
-1. Tester sees this for the 1st time with no prior knowledge
+# 1. 1st day of work and was given this task
+# 1. There is no requirements documentation
+# 1. The development follows an iterative methodology.  This is the 1st iterative cycle
+# 1. Tester sees this for the 1st time with no prior knowledge
 
 ## Test approach (1st draft)
 1. Test objectives:  Assessment the web page for any possible bugs 
