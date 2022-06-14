@@ -21,13 +21,13 @@ Note: Development team usually work in collaboration and a quick huddle before t
     * Registration
     * Login/out
     * Password reset
-2.2.	Dynamic Approach: Exploratory testing
-2.2.1.	Put the tester in the shoe of a user who has no idea how the site should behave
-2.2.2.	Usability: How user friendly it is
-2.3.	Methodical approach: Checklist of 
-2.3.1.	List items in 2.1 above
-2.3.2.	browsers intended to test.  
-3.	Entry & exit criteria
-3.1.	Entry: when the website if loaded and accessible.  A quick confirmation with Dev.
-3.2.	Exit: when no more bugs could be found or time is up.  
+  - Dynamic Approach: Exploratory testing
+    * Put the tester in the shoe of a user who has no idea how the site should behave
+    * Usability: How user friendly it is
+  - Methodical approach: Checklist of 
+    * List items in 2.1 above
+    * browsers intended to test.  
+1. Entry & exit criteria
+  - Entry: when the website if loaded and accessible.  A quick confirmation with Dev.
+  - Exit: when no more bugs could be found or time is up.  
 
