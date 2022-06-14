@@ -6,10 +6,11 @@
 
 # Test approach (1st draft)
 1. Test objectives:  Assessment the web page for any possible bugs 
-2.	Test approach: 
-2.1.	Dynamic Approach: Exploratory testing.  
-Reason: there is no requirement documentation and this is the 1st iterative cycle.
-2.2.	Methodical approach: Checklist of browsers intended to test
+1. Test approach: 
+1. Dynamic Approach: Exploratory testing.  
+1. Reason: there is no requirement documentation and this is the 1st iterative cycle.
+
+Methodical approach: Checklist of browsers intended to test
 3.	Entry & exit criteria
 3.1.	Entry: when the website is released by developer & is accessible.  A quick confirmation with Dev.
 3.2.	Exit: when no more bugs could be found or time is up.  
