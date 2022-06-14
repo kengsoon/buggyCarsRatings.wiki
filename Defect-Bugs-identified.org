@@ -40,19 +40,18 @@ In step 2, there is no mandatory field to record any form of contact information
 1. Email address verification/requiring users to verify the registration via the email address provided would be an added security so as to reduce attacks (denial of service where hackers keep spamming the registration process)
 
 
+** Defect #3: 
+User is unable to contact Buggy Ratings in the event of a failure
 
-
-Defect #3: User is unable to contact Buggy Ratings in the event of a failure
-
-Description: 
+*** Description: 
 The user is unable to contact Buggy Cars Rating in the event of a failure as there is no contact where user can communicate with Buggy Cars Rating
 
-Reproduction steps
+*** Reproduction steps
 NA.  Surf around the web pages but unable to find a way to contact Buggy Cars Rating
 
-Expected result
+*** Expected result
 The user should be able to contact Buggy Cars Rating in the event of a failure.
 
-Actual result
+*** Actual result
 NA.  This may be discussed/refined further in the next huddle/discussion
 
