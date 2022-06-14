@@ -4,16 +4,14 @@
 1. The development follows an iterative methodology.  This is the 1st iterative cycle
 1. Tester sees this for the 1st time with no prior knowledge
 
-# Test approach (1st draft)
+## Test approach (1st draft)
 1. Test objectives:  Assessment the web page for any possible bugs 
 1. Test approach: <br/>
-  Dynamic Approach: Exploratory testing. <br/> 
-  Reason: there is no requirement documentation and this is the 1st iterative cycle.
-
-Methodical approach: Checklist of browsers intended to test
-3.	Entry & exit criteria
-3.1.	Entry: when the website is released by developer & is accessible.  A quick confirmation with Dev.
-3.2.	Exit: when no more bugs could be found or time is up.  
+  * Dynamic Approach: Exploratory testing. Reason: there is no requirement documentation and this is the 1st iterative cycle. <br/>
+  * Methodical approach: Checklist of browsers intended to test
+1. Entry & exit criteria <br/>
+  Entry: when the website is released by developer & is accessible.  A quick confirmation with Dev. <br/>
+  Exit: when no more bugs could be found or time is up.  
 
 
 # Test approach (Revised) 
