@@ -1,4 +1,5 @@
-** Defect #1: User is unable to login after successful registration for an Account
+** Defect #1: 
+User is unable to login after successful registration for an Account
 
 *** Description: 
 The user fails to successfully register with Buggy Cars Ratting though the user has provided the requested information in the register with Buggy Cars Rating page
@@ -18,7 +19,8 @@ In step 4, user failed to login though the correct username and password was ent
 
 
 
-** Defect #2: Email address was not required during registration instead, it would be a good practice to be a mandatory field
+** Defect #2: 
+Email address was not required during registration instead, it would be a good practice to be a mandatory field
  
 *** Description: 
 Email address and/or any other form of contact information were not made a mandatory field, thus the contact with the applicant is lost in the event of a fail registration.
