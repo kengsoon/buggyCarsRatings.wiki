@@ -13,7 +13,7 @@
   - Entry: when the website is released by developer & is accessible.  A quick confirmation with Dev. 
   - Exit: when no more bugs could be found or time is up.  
 
-** Test approach (Revised) 
+** Test approach (Revised: After a quick look at the website) 
 Note: Development team usually work in collaboration and a quick huddle before test start.  After a quick review of the web, minor addition to the test approach  
 1. Test objectives:  Assess the web page for any possible bugs 
 1. Test approach:
